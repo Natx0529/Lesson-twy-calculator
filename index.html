@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Простой калькулятор семейного бюджета: доходы, расходы, сбережения и баланс в одном месте.">
+    <title>Семейный бюджет — главная</title>
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    <div class="page-wrap">
+        <header class="site-header">
+            <a class="site-logo" href="index.html">Семейный бюджет</a>
+            <nav class="site-nav-links" aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="calculator.html">Калькулятор</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h1>Добро пожаловать</h1>
+                <p class="lead">
+                    Небольшой инструмент для учёта доходов и расходов семьи: добавляйте строки,
+                    учитывайте сбережения и сразу видите общий баланс — без регистрации и установки.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn" href="calculator.html">Открыть калькулятор</a>
+                    <a class="btn btn-ghost" href="#features">Возможности</a>
+                </div>
+            </section>
+
+            <section id="features" class="features" aria-labelledby="features-title">
+                <h2 id="features-title" class="visually-hidden">Возможности</h2>
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">📊</span>
+                    <h2>Доходы и расходы</h2>
+                    <p>Добавляйте позиции с суммой и описанием, просматривайте их в таблицах и удаляйте лишнее.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">💰</span>
+                    <h2>Сбережения и баланс</h2>
+                    <p>Укажите отложенную сумму — она учтётся в остатке. Итоги обновляются при каждом изменении.</p>
+                </article>
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">🌓</span>
+                    <h2>Светлая и тёмная тема</h2>
+                    <p>Выбор темы сохраняется в браузере, чтобы было комфортно днём и вечером.</p>
+                </article>
+            </section>
+
+            <section class="cta-strip" aria-label="Призыв к действию">
+                <p>Готовы посчитать бюджет? Переходите к калькулятору.</p>
+                <a class="btn" href="calculator.html">Перейти к калькулятору</a>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            Учебный проект · статический сайт · откройте <code>index.html</code> в браузере или поднимите локальный сервер
+        </footer>
+    </div>
+
+    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Переключить тему">
+        <span id="themeToggleIcon" aria-hidden="true">🌙</span>
+        <span id="themeToggleText">Тёмная</span>
+    </button>
+
+    <style>
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+    <script src="js/theme.js" defer></script>
+</body>
+</html>

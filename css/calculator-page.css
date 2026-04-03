@@ -1,0 +1,194 @@
+/* Страница калькулятора */
+.calc-page {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 24px 16px 80px;
+}
+
+.calc-page .container {
+    background-color: var(--surface);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px var(--surface-shadow);
+    width: 100%;
+    max-width: 640px;
+    text-align: center;
+}
+
+.calc-page h1 {
+    color: var(--text);
+    margin-top: 0;
+}
+
+.calc-page label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+}
+
+.calc-page input[type="number"],
+.calc-page input[type="text"] {
+    width: 45%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: var(--input-bg);
+    color: var(--text);
+}
+
+.calc-page input::placeholder {
+    color: var(--muted);
+}
+
+.calc-page .container > form button[type="button"],
+.calc-page .container > form button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.calc-page .container > form button[type="button"]:hover,
+.calc-page .container > form button[type="submit"]:hover {
+    background-color: var(--accent-hover);
+}
+
+.calc-page .result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text);
+}
+
+.calc-page .overall-balance {
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--surface);
+    text-align: left;
+    color: var(--text);
+    font-weight: 700;
+}
+
+.calc-page .overall-balance + .overall-balance {
+    margin-top: 8px;
+}
+
+.calc-page .income-expense-list {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.calc-page .income-expense-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.calc-page .income-expense-row div {
+    width: 48%;
+}
+
+.calc-page .income-expense-row span {
+    font-weight: bold;
+}
+
+.calc-page .form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    gap: 8px;
+}
+
+.calc-page .form-row input {
+    width: 48%;
+}
+
+.calc-page .form-row--full input {
+    width: 100%;
+}
+
+.calc-page .table-wrap {
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.calc-page .table-card {
+    width: 48%;
+    min-width: 200px;
+    text-align: left;
+    flex: 1 1 240px;
+}
+
+.calc-page table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--surface);
+}
+
+.calc-page thead th {
+    text-align: left;
+    font-weight: 700;
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+}
+
+.calc-page tbody td {
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    vertical-align: top;
+    word-break: break-word;
+}
+
+.calc-page tbody tr:nth-child(even) td {
+    background-color: var(--row-alt);
+}
+
+.calc-page tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.calc-page th.col-num,
+.calc-page td.col-num {
+    width: 44px;
+    white-space: nowrap;
+    color: var(--muted);
+}
+
+.calc-page th.col-actions,
+.calc-page td.col-actions {
+    width: 110px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.calc-page .btn-icon {
+    width: auto;
+    padding: 6px 10px;
+    font-size: 14px;
+    border-radius: 8px;
+}
+
+.calc-page .btn-danger {
+    background-color: #d64545;
+}
+
+.calc-page .btn-danger:hover {
+    background-color: #bf3b3b;
+}
